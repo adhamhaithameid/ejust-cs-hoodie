@@ -90,25 +90,27 @@ window.HOODIES = [
     source: { name: "Behance", url: "https://www.behance.net/gallery/131105257/CSE-Hoodie-Design" } }
 ];
 
-window.REGIONS = { us: "United States", egypt: "Egypt", world: "Rest of the world", cs: "CS departments" };
-
-window.TAGS = {
-  "arch": "Arched name",
-  "crest": "Crest or seal",
-  "script": "Script lettering",
-  "minimal": "Small chest mark",
-  "back-print": "Big back print",
-  "graphic": "Picture or illustration",
-  "badge": "Round badge",
-  "hood-color": "Colour inside the hood",
-  "color-block": "Colour-block sleeves",
-  "embroidery": "Embroidery",
-  "vintage": "Vintage look",
-  "two-color": "Two colours only",
-  "subject-first": "Subject name first",
-  "tech-detail": "Tech detail",
-  "arabic": "Arabic text"
+// Short names used on the cards and in the copied message.
+window.LABELS = {
+  "harvard-arc": "Harvard grey",
+  "harvard-crest": "Harvard crimson",
+  "yale": "Yale",
+  "mit": "MIT",
+  "stanford": "Stanford",
+  "princeton": "Princeton",
+  "columbia": "Columbia",
+  "berkeley": "Berkeley",
+  "auc-black": "AUC black",
+  "auc-white": "AUC white",
+  "cairo": "Cairo University",
+  "cac": "Cairo American College",
+  "oxford": "Oxford",
+  "cambridge": "Cambridge",
+  "utokyo": "UTokyo",
+  "kyoto": "Kyoto",
+  "kaist": "KAIST",
+  "tmu": "Toronto Met CS",
+  "cmu": "CMU SCS",
+  "fhgr": "FHGR CS",
+  "behance": "CSE concept"
 };
-
-// What a friend can say they like about one hoodie.
-window.LIKES = { layout: "Layout", colors: "Colours", type: "Lettering", print: "Print style" };

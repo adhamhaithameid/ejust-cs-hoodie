@@ -6,11 +6,10 @@ Step 1 is to choose one base design. Step 2 is to make our own version in E-JUST
 
 ## How to vote
 
-1. Open the site.
-2. Press the heart on each hoodie you like.
-3. Tap what you like about it: layout, colours, lettering or print style.
-4. Type your name and press **Copy my picks**.
-5. Paste the text in the group chat.
+1. Open the site on your phone or computer.
+2. Tap up to 3 hoodies you like.
+3. Press **Copy message** (or **Share** on a phone).
+4. Paste the message in the group chat. Example: `My picks for the E-JUST CS hoodie: #2 Harvard crimson, #13 Oxford`
 
 Your picks stay in your browser (localStorage). Nothing goes to a server.
 
@@ -20,8 +19,8 @@ Your picks stay in your browser (localStorage). Nothing goes to a server.
 | --- | --- |
 | `index.html` | The page |
 | `style.css` | The look |
-| `data.js` | The 21 hoodies: school, notes, tags, colours, source link |
-| `app.js` | Filters, picks, copy to clipboard |
+| `data.js` | The 21 hoodies: short name, note, photo, source link |
+| `app.js` | Picks (up to 3), message, copy and share |
 | `img/` | Reference photos |
 
 No build step and no libraries. To run it on your computer, open `index.html` in a browser.
@@ -29,7 +28,7 @@ No build step and no libraries. To run it on your computer, open `index.html` in
 ## Add a hoodie
 
 1. Put a square photo in `img/`.
-2. Add one entry to `window.HOODIES` in `data.js`.
+2. Add one entry to `window.HOODIES` and one short name to `window.LABELS` in `data.js`.
 
 ## GitHub Pages
 

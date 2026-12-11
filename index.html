@@ -2,61 +2,40 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pick a base design · E-JUST CS hoodie</title>
-  <meta name="description" content="21 university hoodies. Pick the ones you like so we can choose a base design for the E-JUST Computer Science hoodie.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F8F6F2">
+  <title>Pick the E-JUST CS hoodie</title>
+  <meta name="description" content="Pick up to 3 hoodies you like. We use the picks to choose a base design for the E-JUST Computer Science hoodie.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>E-JUST Computer Science hoodie</p>
-      <h1>Pick a base design</h1>
-      <p class="lead">Here are 21 hoodies from universities in the US, Egypt, Europe and Asia. Pick the ones you like, and say what you like about each one. Then copy your picks and send them to the group.</p>
-      <ol class="steps">
-        <li><strong>Pick:</strong> press the heart on each hoodie you like.</li>
-        <li><strong>Say why:</strong> tap layout, colours, lettering or print style.</li>
-        <li><strong>Send:</strong> press "Copy my picks" and paste it in the group chat.</li>
-      </ol>
-    </div>
+  <header class="top">
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>E-JUST Computer Science</p>
+    <h1>Pick the hoodie you like</h1>
+    <p class="lead">Tap up to 3. Then copy the message and send it to the group.</p>
   </header>
 
-  <main class="wrap">
-    <section class="filters" aria-label="Filters">
-      <div class="filter-row" role="group" aria-label="Region">
-        <span class="filter-label">Region</span>
-        <div class="chips" id="region-chips"></div>
-      </div>
-      <div class="filter-row" role="group" aria-label="Style">
-        <span class="filter-label">Style</span>
-        <div class="chips" id="tag-chips"></div>
-      </div>
-      <label class="only-picks"><input type="checkbox" id="only-picks"> Show only my picks</label>
-    </section>
-
-    <p class="count" id="count" aria-live="polite"></p>
-    <div class="grid" id="grid"></div>
-    <p class="empty" id="empty" hidden>No hoodie fits these filters. Clear a filter to see more.</p>
-
-    <section class="next">
-      <h2>What happens next</h2>
-      <p>When the votes are in, we take the base design with the most picks. Then we make our own version in E-JUST colours: red <code>#EA232B</code> and black <code>#050708</code>, with a Japanese touch.</p>
-    </section>
+  <main>
+    <ul class="grid" id="grid" aria-label="Hoodie options"></ul>
 
     <footer class="credits">
-      <p>Photos belong to the stores and sellers named on each card. They are here only as design reference for a student project. Some items are fan-made or from third-party sellers, and the card says so. Colour dots are approximate.</p>
+      <p>We take the design with the most picks, then make our own version in E-JUST red and black.</p>
+      <details>
+        <summary>Photo sources</summary>
+        <p>The photos belong to these stores and sellers. They are here only as design reference for a student project.</p>
+        <ol id="sources"></ol>
+      </details>
     </footer>
   </main>
 
-  <div class="bar" id="bar">
-    <div class="wrap bar-inner">
-      <p class="bar-count" id="bar-count" aria-live="polite">0 picks</p>
-      <label class="name-field">
-        <span class="sr-only">Your name</span>
-        <input type="text" id="name" placeholder="Your name" autocomplete="nickname" maxlength="40">
-      </label>
-      <button type="button" class="btn primary" id="copy">Copy my picks</button>
-      <button type="button" class="btn" id="clear">Clear</button>
+  <div class="bar">
+    <div class="bar-inner">
+      <p class="message" id="message" aria-live="polite"></p>
+      <div class="actions">
+        <button type="button" class="btn ghost" id="clear">Clear</button>
+        <button type="button" class="btn ghost" id="share" hidden>Share</button>
+        <button type="button" class="btn primary" id="copy">Copy message</button>
+      </div>
     </div>
   </div>
 
