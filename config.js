@@ -9,7 +9,14 @@
 // The Firebase web config is meant to be public: the Firestore rules protect the votes.
 
 // ---- PASTE BELOW THIS LINE ----
-
+const firebaseConfig = {
+  apiKey: "AIzaSyC3aeD4ot8XYafgKhLB6ZOtIHvegy9AR3U",
+  authDomain: "ejust-cs-hoodie.firebaseapp.com",
+  projectId: "ejust-cs-hoodie",
+  storageBucket: "ejust-cs-hoodie.firebasestorage.app",
+  messagingSenderId: "524034371979",
+  appId: "1:524034371979:web:bd80aad5a1e947af7d7f8e"
+};
 // ---- PASTE ABOVE THIS LINE ----
 
 window.FIREBASE_CONFIG = (typeof firebaseConfig !== "undefined") ? firebaseConfig : null;
