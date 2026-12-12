@@ -1,17 +1,15 @@
-// Vote store settings.
+// Vote store settings for the Firebase project "ejust-cs-hoodie".
 //
-// Leave this as null to run in preview mode: votes then stay in this browser only.
+// HOW TO CONNECT (one time):
+// 1. In the Firebase console, open the project, click "Add app", then the </> web icon.
+// 2. Copy ONLY the block that starts with "const firebaseConfig = {" and ends with "};".
+// 3. Paste it on the empty line between the two PASTE markers below, then commit.
 //
-// To collect real votes, paste the web app config from your Firebase project here.
-// See SETUP.md. The Firebase web config is meant to be public: Firestore rules,
-// not this file, protect the votes.
-//
-// Example shape:
-// window.FIREBASE_CONFIG = {
-//   apiKey: "...",
-//   authDomain: "your-project.firebaseapp.com",
-//   projectId: "your-project",
-//   appId: "..."
-// };
+// While no config is pasted, the page runs in preview mode (votes stay in one browser).
+// The Firebase web config is meant to be public: the Firestore rules protect the votes.
 
-window.FIREBASE_CONFIG = null;
+// ---- PASTE BELOW THIS LINE ----
+
+// ---- PASTE ABOVE THIS LINE ----
+
+window.FIREBASE_CONFIG = (typeof firebaseConfig !== "undefined") ? firebaseConfig : null;
