@@ -1,8 +1,13 @@
 (function () {
   "use strict";
 
-  var hoodies = window.HOODIES;
+  var groups = window.GROUPS;
   var labels = window.LABELS;
+  // Order the hoodies by group. The numbers on the cards follow this order.
+  var hoodies = [];
+  groups.forEach(function (g) {
+    window.HOODIES.forEach(function (h) { if (h.region === g.id) hoodies.push(h); });
+  });
   var store = window.VoteStore;
   var PICK_KEY = "ejust-hoodie-draft-v3";
 
@@ -39,6 +44,37 @@
 
   var checkSvg = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg>';
 
+  // Groups: a heading and a grid each, plus a row of jump buttons at the top
+  var lists = {};
+  var jump = $("jump");
+  groups.forEach(function (g) {
+    var count = hoodies.filter(function (h) { return h.region === g.id; }).length;
+    if (!count) return;
+    var sec = document.createElement("section");
+    sec.className = "group";
+    sec.id = "group-" + g.id;
+    sec.setAttribute("aria-labelledby", "group-title-" + g.id);
+    sec.innerHTML = '<div class="group-head"><h2></h2><span class="group-count"></span></div><p class="group-note"></p><ul class="grid"></ul>';
+    sec.querySelector("h2").id = "group-title-" + g.id;
+    sec.querySelector("h2").textContent = g.title;
+    sec.querySelector(".group-count").textContent = count;
+    sec.querySelector(".group-note").textContent = g.note;
+    lists[g.id] = sec.querySelector(".grid");
+    lists[g.id].setAttribute("aria-label", g.title);
+    grid.appendChild(sec);
+
+    var chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "chip";
+    chip.textContent = g.title;
+    chip.addEventListener("click", function () {
+      var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+      sec.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    });
+    jump.appendChild(chip);
+  });
+  $("count-all").textContent = hoodies.length;
+
   // Cards
   var cards = {};
   hoodies.forEach(function (h, i) {
@@ -59,11 +95,12 @@
     b.addEventListener("click", function () { toggle(h.id); });
     cards[h.id] = b;
     li.appendChild(b);
-    grid.appendChild(li);
+    lists[h.region].appendChild(li);
   });
 
   // Photo sources
   hoodies.forEach(function (h) {
+    if (!h.source) return; // drawn for this vote
     var li = document.createElement("li");
     var a = document.createElement("a");
     a.href = h.source.url;

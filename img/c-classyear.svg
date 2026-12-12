@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="600" height="600">
+<rect width="400" height="400" fill="#FFFFFF"/>
+<g stroke-linejoin="round">
+<path d="M122,112 C96,118 84,140 78,176 L60,318 L97,326 L111,200 Z" fill="#1D1D1F" stroke="#464647" stroke-width="1.5"/>
+<path d="M278,112 C304,118 316,140 322,176 L340,318 L303,326 L289,200 Z" fill="#1D1D1F" stroke="#464647" stroke-width="1.5"/>
+<path d="M60,318 L97,326 L95,344 L58,336 Z" fill="#1A1A1C" stroke="#464647" stroke-width="1.5"/>
+<path d="M340,318 L303,326 L305,344 L342,336 Z" fill="#1A1A1C" stroke="#464647" stroke-width="1.5"/>
+<path d="M120,112 C152,103 248,103 280,112 L296,338 L104,338 Z" fill="#1D1D1F" stroke="#464647" stroke-width="1.5"/>
+<path d="M104,338 L296,338 L294,360 L106,360 Z" fill="#1A1A1C" stroke="#464647" stroke-width="1.5"/>
+<path d="M146,114 C142,70 168,46 200,44 C232,46 258,70 254,114 C246,152 222,166 200,168 C178,166 154,152 146,114 Z" fill="#1B1B1D" stroke="#464647" stroke-width="1.5"/>
+<path d="M168,120 C176,140 224,140 232,120" fill="none" stroke="#464647" stroke-width="1.2"/>
+</g>
+<text x="200" y="212" text-anchor="middle" font-family="&#x27;Arial Black&#x27;, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="40" font-weight="900" fill="#FFFFFF" letter-spacing="2">E-JUST</text><text x="200" y="240" text-anchor="middle" font-family="&#x27;Arial Black&#x27;, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="13" font-weight="700" fill="#E3242B" letter-spacing="3">COMPUTER SCIENCE</text><line x1="150" y1="256" x2="250" y2="256" stroke="#FFFFFF" stroke-width="1.5"/><text x="200" y="282" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, &#x27;Courier New&#x27;, monospace" font-size="15" font-weight="700" fill="#FFFFFF" >CLASS OF 20XX</text><text x="200" y="302" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, &#x27;Courier New&#x27;, monospace" font-size="9" font-weight="400" fill="#8A8A8A" >the year goes here</text>
+<text x="384" y="388" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" fill="#8A847C">back</text>
+</svg>

@@ -39,7 +39,7 @@ The Firebase web config is meant to be public. The rules in `firestore.rules` pr
 
 - Each visitor gets a random anonymous id. The page stores no names and no emails.
 - Each id can send one vote. Nobody can change or delete a vote from the page.
-- A vote must hold only the 21 hoodie ids.
+- A vote must hold only the hoodie ids from `data.js` (49 now).
 
 ## Limits
 
@@ -49,3 +49,9 @@ One vote per person is one vote per browser. A person can vote again from anothe
 
 - See all votes: **Firestore Database → Data → votes**.
 - Start again: delete the `votes` collection there.
+
+## Add or remove a hoodie
+
+1. Add it to `window.HOODIES` and `window.LABELS` in `data.js`. Never change an id that already has votes.
+2. Put the new id in the `hasOnly([...])` list in `firestore.rules`, and raise the `size() <=` number to the new total.
+3. Publish the same rules in the Firebase console (Firestore, Rules tab) first. Then push the site. If you push first, votes that include the new id fail.

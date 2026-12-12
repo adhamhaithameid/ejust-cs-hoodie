@@ -4,6 +4,7 @@ rules_version = '2';
 // - Each visitor signs in anonymously. The vote document id is that sign-in id.
 // - A visitor can create one vote. Nobody can change or delete a vote from the page.
 // - Anyone signed in (also anonymously) can read the votes to see the totals.
+// - The id list must match the ids in data.js. Update it here and in the Firebase console together.
 service cloud.firestore {
   match /databases/{database}/documents {
     match /votes/{uid} {
@@ -13,8 +14,8 @@ service cloud.firestore {
         && request.resource.data.keys().hasOnly(['picks', 'at'])
         && request.resource.data.picks is list
         && request.resource.data.picks.size() > 0
-        && request.resource.data.picks.size() <= 21
-        && request.resource.data.picks.hasOnly(["harvard-arc", "harvard-crest", "yale", "mit", "stanford", "princeton", "columbia", "berkeley", "auc-black", "auc-white", "cairo", "cac", "oxford", "cambridge", "utokyo", "kyoto", "kaist", "tmu", "cmu", "fhgr", "behance"])
+        && request.resource.data.picks.size() <= 49
+        && request.resource.data.picks.hasOnly(["harvard-arc", "harvard-crest", "yale", "mit", "stanford", "princeton", "columbia", "berkeley", "auc-black", "auc-white", "cairo", "cac", "oxford", "cambridge", "utokyo", "kyoto", "kaist", "tmu", "cmu", "fhgr", "behance", "waterloo-cs", "melbourne", "keio", "tum", "edinburgh", "imperial", "toronto", "c-hinomaru", "c-terminal", "c-hello", "c-varsity", "c-binary", "c-katakana", "c-pyramid", "c-circuit", "c-minimal", "c-gitgraph", "c-classyear", "s-embroidery", "s-colorblock", "s-contrast-hood", "s-sleeve-print", "s-big-back", "s-full-zip", "s-half-zip", "s-washed", "s-tonal", "s-varsity-patch"])
         && request.resource.data.at == request.time;
       allow update, delete: if false;
     }

@@ -21,7 +21,7 @@
   </script>
   <title>Vote: E-JUST CS hoodie</title>
   <meta name="description" content="Pick the hoodie designs you like. Anonymous, one vote per person.">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <header class="topbar">
@@ -38,11 +38,12 @@
     <section class="view" id="view-vote" aria-labelledby="vote-title">
       <div class="intro">
         <h1 id="vote-title">Which hoodies do you like?</h1>
-        <p class="lead">Pick as many as you like, then send your vote. You can vote once, and no one sees who you are.</p>
+        <p class="lead">Pick as many as you like from <span id="count-all">all</span> designs, then send your vote. You can vote once, and no one sees who you are.</p>
       </div>
+      <nav class="jump" id="jump" aria-label="Jump to a group"></nav>
       <p class="banner" id="voted-banner" hidden>You already voted. Your picks have a red tick. <a href="#results">See the results</a></p>
       <p class="banner muted" id="preview-banner" hidden>Preview mode: votes stay on this device until the vote store is connected.</p>
-      <ul class="grid" id="grid" aria-label="Hoodie designs"></ul>
+      <div class="groups" id="grid"></div>
       <div class="page-nav">
         <a class="btn" href="#results">See the results <span aria-hidden="true">→</span></a>
       </div>
@@ -67,7 +68,7 @@
       <p>We take the design with the most votes, then make our own version in E-JUST red and black.</p>
       <details>
         <summary>Photo sources</summary>
-        <p>The photos belong to these stores and sellers. They are here only as design reference for a student project.</p>
+        <p>The photos belong to these stores and sellers. They are here only as design reference for a student project. The "E-JUST CS ideas" and "Hoodie styles" are simple drawings made for this vote.</p>
         <ol id="sources"></ol>
       </details>
     </footer>
@@ -99,8 +100,8 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="data.js"></script>
-  <script src="config.js?v=6"></script>
-  <script src="store.js?v=6"></script>
-  <script src="app.js?v=6"></script>
+  <script src="config.js?v=7"></script>
+  <script src="store.js?v=7"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>

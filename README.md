@@ -2,7 +2,7 @@
 
 A one-page site where Computer Science students at E-JUST vote for the hoodie designs they like.
 
-- Pick as many of the 21 designs as you like.
+- Pick as many of the 49 designs as you like, in 6 groups: E-JUST CS ideas, hoodie styles, CS department hoodies, USA, Egypt and around the world.
 - Send one vote. Votes are anonymous.
 - After you vote, the **Results** tab shows live totals.
 
@@ -14,7 +14,8 @@ Step 1 is to choose one base design. Step 2 is to make our own version in E-JUST
 | --- | --- |
 | `index.html` | The page: Vote and Results tabs, review sheet |
 | `style.css` | The look and the motion |
-| `data.js` | The 21 hoodies: short name, note, photo, source link |
+| `data.js` | The 49 hoodies and the 6 groups: short name, note, picture, source link |
+| `tools/draw_hoodies.py` | Draws the E-JUST idea and style mockups in `img/` (run `python3 tools/draw_hoodies.py img`) |
 | `config.js` | Firebase web config (empty = preview mode) |
 | `store.js` | Saves votes and reads totals (Firebase or preview) |
 | `app.js` | Picks, review, send, results, navigation |

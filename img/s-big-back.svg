@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="600" height="600">
+<rect width="400" height="400" fill="#FFFFFF"/>
+<g stroke-linejoin="round">
+<path d="M122,112 C96,118 84,140 78,176 L60,318 L97,326 L111,200 Z" fill="#2B2B2E" stroke="#515154" stroke-width="1.5"/>
+<path d="M278,112 C304,118 316,140 322,176 L340,318 L303,326 L289,200 Z" fill="#2B2B2E" stroke="#515154" stroke-width="1.5"/>
+<path d="M60,318 L97,326 L95,344 L58,336 Z" fill="#272729" stroke="#515154" stroke-width="1.5"/>
+<path d="M340,318 L303,326 L305,344 L342,336 Z" fill="#272729" stroke="#515154" stroke-width="1.5"/>
+<path d="M120,112 C152,103 248,103 280,112 L296,338 L104,338 Z" fill="#2B2B2E" stroke="#515154" stroke-width="1.5"/>
+<path d="M104,338 L296,338 L294,360 L106,360 Z" fill="#272729" stroke="#515154" stroke-width="1.5"/>
+<path d="M146,114 C142,70 168,46 200,44 C232,46 258,70 254,114 C246,152 222,166 200,168 C178,166 154,152 146,114 Z" fill="#28282A" stroke="#515154" stroke-width="1.5"/>
+<path d="M168,120 C176,140 224,140 232,120" fill="none" stroke="#515154" stroke-width="1.2"/>
+</g>
+<text x="200" y="214" text-anchor="middle" font-family="&#x27;Arial Black&#x27;, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="34" font-weight="900" fill="#FFFFFF" >COMPUTER</text><text x="200" y="252" text-anchor="middle" font-family="&#x27;Arial Black&#x27;, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="34" font-weight="900" fill="#E3242B" >SCIENCE</text><text x="200" y="280" text-anchor="middle" font-family="&#x27;Arial Black&#x27;, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="10" font-weight="700" fill="#CACACB" letter-spacing="2">E-JUST · EGYPT · JAPAN</text>
+<text x="384" y="388" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" fill="#8A847C">back</text>
+</svg>
