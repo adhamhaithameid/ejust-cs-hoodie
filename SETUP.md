@@ -1,5 +1,7 @@
 # Connect the vote store (Firebase, free)
 
+> Status (2026-12-12): the Firebase project `ejust-cs-hoodie` exists. Anonymous sign-in is on, `adhamhaithameid.github.io` is an authorized domain, Firestore runs in `europe-west1`, and the rules from `firestore.rules` are published. Only the web app config is left: register a web app and paste its `firebaseConfig` block into `config.js` between the PASTE markers.
+
 The page runs in preview mode until you connect a vote store. In preview mode, votes stay on each device.
 
 These steps use the free Firebase Spark plan. It needs a Google account and no payment card. Menu names can change a little in the Firebase console.
