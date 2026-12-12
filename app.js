@@ -241,7 +241,20 @@
     renderVote();
     if (voted()) startWatch();
     renderResults();
+    if (typeof placeTop === "function") placeTop();
   }
+
+  // Back-to-top button: shows after some scrolling, sits above the bottom bar
+  var totop = $("totop");
+  function placeTop() {
+    totop.hidden = window.scrollY < 600;
+    totop.classList.toggle("lift", !bar.classList.contains("hidden"));
+  }
+  window.addEventListener("scroll", placeTop, { passive: true });
+  totop.addEventListener("click", function () {
+    var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+  });
 
   var timer;
   function say(msg) {

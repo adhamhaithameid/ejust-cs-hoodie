@@ -4,17 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#F8F6F2">
+  <script>
+    /* Some phone browsers show a "desktop site" with a wide fake screen.
+       Then we scale the page up so it reads like a phone layout.
+       Add ?phone to the address to preview this mode on a computer. */
+    (function () {
+      var sw = screen.width || 0, iw = window.innerWidth || 0;
+      var forced = /[?&]phone\b/.test(location.search);
+      var coarse = window.matchMedia && matchMedia("(pointer: coarse)").matches;
+      if (forced || (coarse && sw > 0 && sw < 700 && iw > sw * 1.4)) {
+        var base = forced ? 412 : sw;
+        document.documentElement.classList.add("fit-phone");
+        document.documentElement.style.setProperty("--fit", (iw / base).toFixed(3));
+      }
+    })();
+  </script>
   <title>Vote: E-JUST CS hoodie</title>
   <meta name="description" content="Pick the hoodie designs you like. Anonymous, one vote per person.">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="#vote"><span class="dot" aria-hidden="true"></span>E-JUST CS hoodie</a>
       <nav class="tabs" aria-label="Sections">
-        <a class="tab" href="#vote" data-view="vote">Vote</a>
-        <a class="tab" href="#results" data-view="results">Results</a>
+        <a class="tab" href="#vote" data-view="vote"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Vote</a>
+        <a class="tab" href="#results" data-view="results"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>Results</a>
       </nav>
     </div>
   </header>
@@ -28,6 +43,9 @@
       <p class="banner" id="voted-banner" hidden>You already voted. Your picks have a red tick. <a href="#results">See the results</a></p>
       <p class="banner muted" id="preview-banner" hidden>Preview mode: votes stay on this device until the vote store is connected.</p>
       <ul class="grid" id="grid" aria-label="Hoodie designs"></ul>
+      <div class="page-nav">
+        <a class="btn" href="#results">See the results <span aria-hidden="true">→</span></a>
+      </div>
     </section>
 
     <section class="view" id="view-results" aria-labelledby="results-title" hidden>
@@ -40,6 +58,9 @@
         <a class="btn primary" href="#vote">Go to vote</a>
       </div>
       <ol class="results" id="results" aria-label="Votes for each hoodie"></ol>
+      <div class="page-nav">
+        <a class="btn" href="#vote"><span aria-hidden="true">←</span> Back to the designs</a>
+      </div>
     </section>
 
     <footer class="credits">
@@ -73,11 +94,13 @@
     </form>
   </dialog>
 
+  <button type="button" class="totop" id="totop" aria-label="Back to top" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg></button>
+
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="data.js"></script>
   <script src="config.js"></script>
-  <script src="store.js?v=4"></script>
-  <script src="app.js?v=4"></script>
+  <script src="store.js?v=5"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
