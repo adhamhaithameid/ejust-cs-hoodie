@@ -72,7 +72,7 @@ h1 { margin: 0 0 8px; font-size: clamp(26px, 6vw, 40px); line-height: 1.1; lette
 .row-count { flex-shrink: 0; color: var(--muted); font-variant-numeric: tabular-nums; }
 .track { height: 6px; border-radius: 999px; background: #EFECE6; overflow: hidden; }
 .fill { display: block; height: 100%; border-radius: inherit; background: #BDB6AA; transform-origin: left; transform: scaleX(0); transition: transform .6s var(--ease); }
-.row.lead .fill { background: var(--red); }
+.row.top .fill { background: var(--red); }
 .row.mine .row-name::after { content: "Your pick"; margin-left: 8px; padding: 1px 6px; border-radius: 6px; background: var(--red-soft); color: var(--red-ink); font-size: 11px; font-weight: 600; vertical-align: 1px; }
 
 /* Footer */

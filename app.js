@@ -207,7 +207,7 @@
       li.querySelector(".row-count").textContent = c + (total ? " · " + Math.round((c / total) * 100) + "%" : "");
       li.querySelector(".fill").style.transform = "scaleX(" + (c / max) + ")";
       li.classList.toggle("mine", (store.myVote || []).indexOf(h.id) >= 0);
-      li.classList.toggle("lead", i === 0 && c > 0);
+      li.classList.toggle("top", c > 0 && c === max);
       li.setAttribute("aria-label", "#" + number(h.id) + " " + label(h.id) + ": " + c + (c === 1 ? " vote" : " votes"));
       resultsEl.appendChild(li); // moves the row into sorted order
     });
