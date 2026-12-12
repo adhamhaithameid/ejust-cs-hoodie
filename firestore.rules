@@ -1,0 +1,22 @@
+rules_version = '2';
+
+// Votes for the E-JUST CS hoodie page.
+// - Each visitor signs in anonymously. The vote document id is that sign-in id.
+// - A visitor can create one vote. Nobody can change or delete a vote from the page.
+// - Anyone signed in (also anonymously) can read the votes to see the totals.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /votes/{uid} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['picks', 'at'])
+        && request.resource.data.picks is list
+        && request.resource.data.picks.size() > 0
+        && request.resource.data.picks.size() <= 21
+        && request.resource.data.picks.hasOnly(["harvard-arc", "harvard-crest", "yale", "mit", "stanford", "princeton", "columbia", "berkeley", "auc-black", "auc-white", "cairo", "cac", "oxford", "cambridge", "utokyo", "kyoto", "kaist", "tmu", "cmu", "fhgr", "behance"])
+        && request.resource.data.at == request.time;
+      allow update, delete: if false;
+    }
+  }
+}

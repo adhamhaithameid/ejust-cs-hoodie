@@ -1,39 +1,33 @@
-# E-JUST CS hoodie: pick a base design
+# E-JUST CS hoodie: vote for a base design
 
-A one-page site where Computer Science students at E-JUST look at 21 university hoodies and pick the ones they like.
+A one-page site where Computer Science students at E-JUST vote for the hoodie designs they like.
+
+- Pick as many of the 21 designs as you like.
+- Send one vote. Votes are anonymous.
+- After you vote, the **Results** tab shows live totals.
 
 Step 1 is to choose one base design. Step 2 is to make our own version in E-JUST colours (red `#EA232B`, black `#050708`).
-
-## How to vote
-
-1. Open the site on your phone or computer.
-2. Tap up to 3 hoodies you like.
-3. Press **Copy message** (or **Share** on a phone).
-4. Paste the message in the group chat. Example: `My picks for the E-JUST CS hoodie: #2 Harvard crimson, #13 Oxford`
-
-Your picks stay in your browser (localStorage). Nothing goes to a server.
 
 ## Files
 
 | File | What it does |
 | --- | --- |
-| `index.html` | The page |
-| `style.css` | The look |
+| `index.html` | The page: Vote and Results tabs, review sheet |
+| `style.css` | The look and the motion |
 | `data.js` | The 21 hoodies: short name, note, photo, source link |
-| `app.js` | Picks (up to 3), message, copy and share |
+| `config.js` | Firebase web config (empty = preview mode) |
+| `store.js` | Saves votes and reads totals (Firebase or preview) |
+| `app.js` | Picks, review, send, results, navigation |
+| `firestore.rules` | Database rules: one vote per anonymous id, no edits |
+| `SETUP.md` | How to connect the free vote store |
 | `img/` | Reference photos |
 
-No build step and no libraries. To run it on your computer, open `index.html` in a browser.
+No build step. GitHub Pages serves the files as they are.
 
-## Add a hoodie
+## Preview mode
 
-1. Put a square photo in `img/`.
-2. Add one entry to `window.HOODIES` and one short name to `window.LABELS` in `data.js`.
-
-## GitHub Pages
-
-Settings → Pages → Source: "Deploy from a branch" → Branch: `main`, folder `/ (root)`.
+With `window.FIREBASE_CONFIG = null` in `config.js`, the page works, but votes stay in each browser. Follow `SETUP.md` to collect real votes.
 
 ## Photo credit
 
-The photos belong to the stores and sellers named on each card. They are here only as design reference for a student project. They are not for sale and are not part of the final design.
+The photos belong to the stores and sellers named in the "Photo sources" list on the page. They are here only as design reference for a student project.
