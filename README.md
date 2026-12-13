@@ -15,13 +15,12 @@ Step 1 is to choose one base design. Step 2 is to make our own version in E-JUST
 | `index.html` | The page: Vote and Results tabs, review sheet |
 | `style.css` | The look and the motion |
 | `data.js` | The 49 hoodies and the 6 groups: short name, note, picture, source link |
-| `tools/draw_hoodies.py` | Draws the E-JUST idea and style mockups in `img/` (run `python3 tools/draw_hoodies.py img`) |
 | `config.js` | Firebase web config (empty = preview mode) |
 | `store.js` | Saves votes and reads totals (Firebase or preview) |
 | `app.js` | Picks, review, send, results, navigation |
 | `firestore.rules` | Database rules: one vote per anonymous id, no edits |
 | `SETUP.md` | How to connect the free vote store |
-| `img/` | Reference photos |
+| `img/` | Reference photos, and the AI photo mockups for the E-JUST ideas and styles (`c-*.jpg`, `s-*.jpg`) |
 
 No build step. GitHub Pages serves the files as they are.
 
@@ -31,4 +30,4 @@ With `window.FIREBASE_CONFIG = null` in `config.js`, the page works, but votes s
 
 ## Photo credit
 
-The photos belong to the stores and sellers named in the "Photo sources" list on the page. They are here only as design reference for a student project.
+The photos belong to the stores and sellers named in the "Photo sources" list on the page. They are here only as design reference for a student project. The E-JUST ideas and hoodie styles are mockups made with Figma's AI image tool, not real products.
